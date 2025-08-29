@@ -79,6 +79,12 @@ namespace PayStack.Net
 
             [JsonProperty("country_code")]
             public string CountryCode { get; set; }
+
+            [JsonProperty("brand")]
+            public string Brand { get; set; }
+
+            [JsonProperty("signature")]
+            public string Signature { get; set; }
         }
 
         public class Customer
